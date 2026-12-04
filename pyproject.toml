@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantum-explain"
+version = "0.1.0"
+description = "Explain any OpenQASM quantum circuit in plain English: patterns plus step by step."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+quantum-explain = "quantum_explain.cli:main"
+
+[tool.setuptools]
+packages = ["quantum_explain"]
