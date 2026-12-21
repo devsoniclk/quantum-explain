@@ -16,3 +16,6 @@ quantum-explain = "quantum_explain.cli:main"
 
 [tool.setuptools]
 packages = ["quantum_explain"]
+
+[tool.setuptools.package-data]
+quantum_explain = ["py.typed"]
